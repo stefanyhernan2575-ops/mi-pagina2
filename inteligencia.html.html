@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Proyecto: Realidad Virtual y Aumentada</title>
+  <style>
+    :root{
+      --bg:#f8f0fc;          /* fondo lila pastel */
+      --card:#ffffff;        /* tarjetas blancas suaves */
+      --accent:#f7c6e0;      /* rosa pastel para botones y detalles */
+      --muted:#8a6d9f;       /* texto secundario lila suave */
+      --glass: rgba(255,255,255,0.6); /* efecto translúcido */
+      --radius:12px;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:#4a3b57; 
+      line-height:1.6;
+      -webkit-font-smoothing:antialiased;
+      padding:20px;
+    }
+    header{
+      display:flex;
+      gap:20px;
+      align-items:center;
+      margin-bottom:18px;
+    }
+    .logo{
+      width:72px;height:72px;border-radius:14px;
+      background:var(--accent);
+      display:flex;align-items:center;justify-content:center;
+      font-weight:700;font-size:20px;color:white;box-shadow:0 6px 20px rgba(247,198,224,0.3);
+    }
+    h1{margin:0;font-size:1.7rem}
+    nav{margin-left:auto}
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-weight:500}
+    main{display:grid;grid-template-columns:1fr 360px;gap:20px;}
+    .card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(200,180,200,0.3)}
+    .hero{
+      display:flex;flex-direction:column;gap:12px;padding:20px;border-radius:14px;
+      background: linear-gradient(180deg, rgba(247,198,224,0.3), rgba(255,255,255,0.2));
+    }
+    .hero img{width:100%;border-radius:10px;object-fit:cover;height:220px}
+    .grid{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:10px;
+    }
+    h2{margin-top:0;color:#6b4a8a}
+    h3{color:#7c529d;margin-bottom:6px}
+    .accordion{margin-top:10px}
+    .acc-item{margin-bottom:8px;border-radius:10px;overflow:hidden}
+    .acc-trigger{
+      background:var(--glass);padding:10px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;
+      border-radius:8px;font-weight:500;
+    }
+    .acc-content{display:none;padding:10px;background:linear-gradient(180deg, rgba(255,255,255,0.2), rgba(255,255,255,0.05))}
+    footer{margin-top:16px;color:var(--muted);font-size:0.9rem;text-align:center}
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+    @media (max-width:900px){
+      main{grid-template-columns:1fr}
+      nav{display:none}
+    }
+    .btn{display:inline-block;padding:8px 12px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:500}
+    .meta{color:var(--muted);font-size:0.9rem;margin-top:2px}
+    .source{font-size:0.85rem;color:var(--muted);margin-top:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">RV</div>
+    <div>
+      <h1>Realidad Virtual (VR) y Realidad Aumentada (AR)</h1>
+      <div class="meta">Proyecto escolar — información completa y diseño cute</div>
+    </div>
+    <nav>
+      <a href="#intro">Introducción</a>
+      <a href="#apps">Aplicaciones</a>
+      <a href="#tech">Tecnología</a>
+      <a href="#salud">Riesgos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <!-- Introducción -->
+      <article class="card hero" id="intro">
+        <img src="https://via.placeholder.com/1200x600?text=VR+AR+Imagen" alt="Gafas de realidad virtual (espacio reservado)">
+        <h2>¿Qué es la Realidad Virtual y la Realidad Aumentada?</h2>
+        <p>
+          <strong>Realidad Virtual (VR)</strong> es una experiencia inmersiva generada por computadora que sumerge al usuario en un entorno tridimensional simulado. 
+          <strong>Realidad Aumentada (AR)</strong> superpone información digital sobre el mundo real, como gráficos, datos o animaciones interactivas.
+        </p>
+
+        <div class="grid">
+          <div class="card">
+            <h3>Historia y evolución</h3>
+            <p>
+              La VR surgió en la década de 1960 con prototipos básicos, pero se popularizó con dispositivos comerciales en los años 2010. La AR comenzó en 1990 y se expandió con apps móviles y gafas inteligentes. 
+            </p>
+            <p class="meta">Dato interesante: los primeros cascos eran pesados y limitados, hoy hay modelos todo-en-uno ligeros y portátiles.</p>
+          </div>
+          <div class="card">
+            <h3>Diferencias VR vs AR</h3>
+            <ul>
+              <li><strong>VR:</strong> inmersión completa en un mundo virtual.</li>
+              <li><strong>AR:</strong> combina digital con la realidad existente.</li>
+              <li><strong>Uso:</strong> VR para juegos y simulaciones; AR para información útil en tiempo real.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Aplicaciones -->
+      <article class="card" id="apps" style="margin-top:14px">
+        <h2>Aplicaciones principales</h2>
+        <div class="grid">
+          <div>
+            <h3>Entretenimiento y juegos</h3>
+            <p>VR permite experiencias de juegos inmersivos, simuladores y mundos virtuales interactivos.</p>
+          </div>
+          <div>
+            <h3>Educación y formación</h3>
+            <p>Simulaciones históricas, aprendizaje de ciencias, medicina y prácticas de entrenamiento en entornos seguros.</p>
+          </div>
+          <div>
+            <h3>Salud y terapia</h3>
+            <p>Tratamientos para fobias, rehabilitación física, ejercicios cognitivos y meditación guiada.</p>
+          </div>
+          <div>
+            <h3>Industria y diseño</h3>
+            <p>Prototipos 3D, mantenimiento asistido, simulaciones de construcción y diseño industrial con AR y VR.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tecnología -->
+      <article class="card" id="tech" style="margin-top:14px">
+        <h2>Tecnología y componentes</h2>
+        <ul>
+          <li><strong>Pantallas:</strong> LCD y OLED de alta frecuencia para imágenes fluidas.</li>
+          <li><strong>Seguimiento:</strong> sensores y cámaras para detectar cabeza, manos y movimientos.</li>
+          <li><strong>Audio:</strong> sonido 3D espacial para mejorar la inmersión.</li>
+          <li><strong>Software:</strong> motores Unity, Unreal Engine y apps diseñadas específicamente para VR y AR.</li>
+          <li><strong>Controladores:</strong> mandos manuales o guantes especiales que detectan gestos.</li>
+        </ul>
+
+        <div class="accordion" id="faqs">
+          <div class="acc-item">
+            <div class="acc-trigger">¿Qué visor es bueno para empezar? <span>+</span></div>
+            <div class="acc-content">Los visores standalone como Meta Quest 2 son perfectos para principiantes, fáciles de configurar y portátiles.</div>
+          </div>
+          <div class="acc-item">
+            <div class="acc-trigger">¿Se necesita computadora potente? <span>+</span></div>
+            <div class="acc-content">Algunos visores requieren PC (VR de alta gama), mientras que otros funcionan solos con todo integrado.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Riesgos -->
+      <article class="card" id="salud" style="margin-top:14px">
+        <h2>Riesgos y recomendaciones</h2>
+        <ul>
+          <li>Fatiga visual y mareos tras uso prolongado.</li>
+          <li>Tomar descansos cada 20–40 minutos.</li>
+          <li>Ajustar el visor correctamente y evitar brillo excesivo.</li>
+          <li>Supervisar el uso en menores (muchos fabricantes recomiendan +12 años).</li>
+        </ul>
+      </article>
+
+      <footer class="card" style="margin-top:12px">
+        <strong>Créditos y bibliografía corta:</strong>
+        <p class="source">Artículos, guías de dispositivos y estudios sobre VR y AR.</p>
+      </footer>
+    </section>
+
+    <!-- Galería y consejos -->
+    <aside>
+      <div class="card">
+        <h3>Galería de imágenes</h3>
+        <div class="gallery">
+          <img src="https://www.google.com/imgres?q=imagenes%20de%20la%20realidad%20virtual&imgurl=https%3A%2F%2Fi.blogs.es%2F1c0fba%2Frealidad-virtual%2F650_1200.jpeg&imgrefurl=https%3A%2F%2Fwww.xataka.com%2Fbasics%2Frealidad-virtual-que-como-entrar-todo-que-puedes-hacer&docid=Aj4edrX0bzPHjM&tbnid=2htsn352SCmB2M&vet=12ahUKEwit2LC60baQAxWsmLAFHSD4JVEQM3oECBwQAA..i&w=650&h=433&hcb=2&ved=2ahUKEwit2LC60baQAxWsmLAFHSD4JVEQM3oECBwQAA" alt="VR 1">
+          <img src="https://www.google.com/imgres?q=imagenes%20de%20la%20realidad%20virtual&imgurl=https%3A%2F%2Fwww.obicex.es%2Fsites%2Fobicex%2Ffiles%2Fstyles%2Fblog_desktop%2Fpublic%2Fimages%2Fblog%2Fque-son-las-gafas-realidad-virtual.jpg%3Fitok%3DHYaGdYZp&imgrefurl=https%3A%2F%2Fwww.obicex.es%2Fblog%2Faprende-con-obicex%2Fgafas-realidad-virtual&docid=0i92UtBneLsNoM&tbnid=x2Os67dGGNjFFM&vet=12ahUKEwit2LC60baQAxWsmLAFHSD4JVEQM3oFCIQBEAA..i&w=1240&h=700&hcb=2&ved=2ahUKEwit2LC60baQAxWsmLAFHSD4JVEQM3oFCIQBEAA" alt="VR 2">
+          <img src="https://www.google.com/imgres?q=imagenes%20de%20la%20realidad%20virtual&imgurl=https%3A%2F%2Fthecloud.group%2Fwp-content%2Fuploads%2F2022%2F11%2FRealidad-virtual-y-sus-3-tipos-scaled.jpg&imgrefurl=https%3A%2F%2Fthecloud.group%2Frealidad-virtual-y-sus-3-tipos%2F&docid=8MuKya3TMlLkgM&tbnid=yaZwvx6Fnxk5hM&vet=12ahUKEwit2LC60baQAxWsmLAFHSD4JVEQM3oECCUQAA..i&w=2560&h=1707&hcb=2&ved=2ahUKEwit2LC60baQAxWsmLAFHSD4JVEQM3oECCUQAA" alt="AR 1">
+          <img src="https://www.google.com/imgres?q=imagenes%20de%20la%20realidad%20virtual&imgurl=https%3A%2F%2Fwww.telefonica.com%2Fes%2Fwp-content%2Fuploads%2Fsites%2F4%2F2024%2F04%2Fpexels-photo-123335-e1712651914738.jpeg&imgrefurl=https%3A%2F%2Fwww.telefonica.com%2Fes%2Fsala-comunicacion%2Fblog%2Fventajas-terapias-realidad-virtual-personas-diversidad-funcional%2F&docid=1N3DcCZkq36btM&tbnid=wmY6Dzk188EznM&vet=12ahUKEwit2LC60baQAxWsmLAFHSD4JVEQM3oFCIUBEAA..i&w=1880&h=1059&hcb=2&ved=2ahUKEwit2LC60baQAxWsmLAFHSD4JVEQM3oFCIUBEAA" alt="Simulación educativa">
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:12px">
+        <h3>Consejos para tu presentación</h3>
+        <ol>
+          <li>Muestra imágenes y videos de demos VR/AR.</li>
+          <li>Compara VR y AR con ejemplos de la vida real.</li>
+          <li>Incluye sección de seguridad y buenas prácticas.</li>
+          <li>Explica aplicaciones en educación, salud y entretenimiento.</li>
+        </ol>
+      </div>
+    </aside>
+  </main>
+
+  <script>
+    document.querySelectorAll('.acc-trigger').forEach(btn=>{
+      btn.addEventListener('click', ()=> {
+        const content = btn.nextElementSibling;
+        const open = content.style.display === 'block';
+        document.querySelectorAll('.acc-content').forEach(c=>c.style.display = 'none');
+        document.querySelectorAll('.acc-trigger span').forEach(s=>s.textContent = '+');
+        if(!open){
+          content.style.display = 'block';
+          btn.querySelector('span').textContent = '−';
+        } else {
+          content.style.display = 'none';
+          btn.querySelector('span').textContent = '+';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
+
+<!-- CONTACTO -->
+  <section id="contacto" class="section">
+    <h2>Contacto</h2>
+    <form action="#" method="post">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="correo">Correo:</label>
+      <input type="email" id="correo" name="correo" required>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 AutoFuturo. Proyecto educativo de Vehículos Autónomos.</p>
+  <p>NOMBRE:Tatiana Carolina Perez Juarez</P>
+  <p>INSTITUCION:Complejo Educativo Marcos Gomez Nuñez</p>
+</footer>
+
+</body>
+</html>
